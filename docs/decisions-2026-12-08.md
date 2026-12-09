@@ -128,10 +128,13 @@ costs more and buys less.
 recat rule file in use relies on an ICU-only construct.
 Nothing in the repository does, and the bundled examples ship no recat file at
 all.
-Settle it by searching any recat CSVs outside the repository for `(?`, `\p{`
-and `\\p{`.
-This is the decision most worth confirming before it merges, because it
-changes the meaning of a saved rule rather than only its speed.
+Amelia settled this on 2026-12-08: asked whether recat CSVs outside the
+repository might rely on such a construct, she answered "not anything worth
+mentioning", so no saved rule file is at risk and the engine change carries no
+compatibility cost.
+It remains the decision whose effect reaches furthest, because it changes the
+meaning of a saved rule rather than only its speed, so the first pass still
+comes back to her before it merges.
 
 ## D7. `cld2` and `wordcloud2`: move both to `Suggests` (memo 1, option A)
 
