@@ -46,7 +46,7 @@ project overrides that.
 
 **`main` on GitHub takes changes only through a pull request.**
 A direct `git push origin main` was refused on 2026-12-11 with `GH013: Repository rule violations found`, "Changes must be made through a pull request", so nothing reached the remote.
-Commit on a branch, push the branch, and open a pull request; each of those still waits for Amelia's yes, as above.
+Commit on a branch, push the branch, and open a pull request; pushing and opening the pull request wait for Amelia's yes, and so does the merge (local commits on a new branch do not, as "Data risk and unattended work" says).
 Whether the rule allows any bypass was not checked: the repository's rules page on GitHub would show it.
 
 Local review before a pull request uses the suite below plus a review chosen
