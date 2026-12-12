@@ -44,6 +44,11 @@ No delegated autonomy: pushing to the remote and merging into `main` wait for
 Amelia's explicit yes each time, as the global rule requires. Nothing in this
 project overrides that.
 
+**`main` on GitHub takes changes only through a pull request.**
+A direct `git push origin main` was refused on 2026-12-11 with `GH013: Repository rule violations found`, "Changes must be made through a pull request", so nothing reached the remote.
+Commit on a branch, push the branch, and open a pull request; each of those still waits for Amelia's yes, as above.
+Whether the rule allows any bypass was not checked: the repository's rules page on GitHub would show it.
+
 Local review before a pull request uses the suite below plus a review chosen
 from the global routing table. Hosted bot reviews are requested only when she
 asks for one by name.
