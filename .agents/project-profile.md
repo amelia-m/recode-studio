@@ -12,6 +12,8 @@ pull request descriptions keep their generated-with footer.
 
 Amelia, 2026-10-16, answering whether to keep the trailer now that attribution
 is decided per project: "Keep it, and record that in a profile."
+Confirmed again 2026-12-11, asked whether this project has an attribution rule: "yes. update profile".
+The trailer names the model writing that commit, taken from the harness's current attribution line, never copied from an earlier commit.
 
 This covers git and forge text only. Disclosure in published work is a
 separate question and is not settled here.

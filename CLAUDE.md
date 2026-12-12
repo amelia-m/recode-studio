@@ -1061,12 +1061,6 @@ every export is CSV, R or text.
 - Optional: expand the free-text heuristic to let the user override a column's
   candidate flag manually.
 - Optional: README screenshot / demo GIF (capture from a running app).
-- **For Amelia:** the coworker whose first-run restore failed on 2026-09-04
-  (data.table / bit64 binaries gone from CRAN for R 4.6) has a library that
-  matches the bumped lockfile only once she pulls `main` at or after commit
-  `6686cd0`. Until then her `renv::status()` reports those packages out of
-  sync, and she must not run `renv::snapshot()`. Ask her to `git pull` and
-  run `renv::status()` once; "No issues found" closes this item.
 - Defects present in both this repo and upstream, loose ends from the
   September sync, and open decisions are tracked in
   [docs/upstream-port-candidates.md](docs/upstream-port-candidates.md)
