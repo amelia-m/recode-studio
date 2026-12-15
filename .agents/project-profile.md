@@ -12,6 +12,8 @@ pull request descriptions keep their generated-with footer.
 
 Amelia, 2026-10-16, answering whether to keep the trailer now that attribution
 is decided per project: "Keep it, and record that in a profile."
+Confirmed again 2026-12-11, asked whether this project has an attribution rule: "yes. update profile".
+The trailer names the model writing that commit, taken from the harness's current attribution line, never copied from an earlier commit.
 
 This covers git and forge text only. Disclosure in published work is a
 separate question and is not settled here.
@@ -41,6 +43,11 @@ So, in practice:
 No delegated autonomy: pushing to the remote and merging into `main` wait for
 Amelia's explicit yes each time, as the global rule requires. Nothing in this
 project overrides that.
+
+**`main` on GitHub takes changes only through a pull request.**
+A direct `git push origin main` was refused on 2026-12-11 with `GH013: Repository rule violations found`, "Changes must be made through a pull request", so nothing reached the remote.
+Commit on a branch, push the branch, and open a pull request; pushing and opening the pull request wait for Amelia's yes, and so does the merge (local commits on a new branch do not, as "Data risk and unattended work" says).
+Whether the rule allows any bypass was not checked: the repository's rules page on GitHub would show it.
 
 Local review before a pull request uses the suite below plus a review chosen
 from the global routing table. Hosted bot reviews are requested only when she
